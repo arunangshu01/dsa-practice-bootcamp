@@ -127,3 +127,14 @@ dmypy.json
 .idea/
 docs/
 site/
+
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+credentials.json
+service-account.json
+gha-creds-*.json
+id_rsa
+id_ed25519
+private.pem
